@@ -31,7 +31,6 @@
 		"@sveltejs/kit": "^2.0.0",
 		"@sveltejs/vite-plugin-svelte": "^4.0.0",
 		"@testing-library/cypress": "^8.0.2",
-		"@types/cookie": "^0.5.1",
 		"@types/marked": "^4.0.6",
 		"cypress": "^9.5.1",
 		"eslint": "^9.39.5",
@@ -51,7 +50,6 @@
 	},
 	"type": "module",
 	"dependencies": {
-		"cookie": "^0.4.1",
 		"date-fns": "^2.29.2",
 		"image-size": "^1.0.2",
 		"marked": "^4.0.19"
