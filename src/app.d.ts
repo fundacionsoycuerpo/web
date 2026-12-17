@@ -7,10 +7,6 @@ declare namespace App {
 		stack?: string;
 	}
 
-	interface Locals {
-		userid: string;
-	}
-
 	// interface PageData {}
 
 	// interface Platform {}
