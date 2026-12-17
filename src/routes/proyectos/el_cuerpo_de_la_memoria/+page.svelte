@@ -1,3 +1,7 @@
+<script lang="ts">
+	import { resolve } from '$app/paths';
+</script>
+
 <div class="inner-content">
 	<section class="ecdlm description">
 		<div class="container">
@@ -15,7 +19,7 @@
 		<div class="container">
 			<div class="event">
 				<h2>El Cuerpo de la Memoria 2019</h2>
-				<a href="/galeria/2019_09_05_el_cuerpo_de_la_memoria">Ir a la galería</a>
+				<a href={resolve('/galeria/[slug]', { slug: '2019_09_05_el_cuerpo_de_la_memoria' })}>Ir a la galería</a>
 				<img src="/img/afiche_el_cuerpo_de_la_memoria.jpg" alt="" width="679" height="960" />
 			</div>
 
@@ -29,10 +33,10 @@
 		<h2>Otros proyectos</h2>
 		<ul>
 			<li>
-				<a href="/proyectos/somos_cerro">Somos Cerro</a>
+				<a href={resolve('/proyectos/somos_cerro')}>Somos Cerro</a>
 			</li>
 			<li>
-				<a href="/proyectos/cuerpo_territorio">Cuerpo Territorio</a>
+				<a href={resolve('/proyectos/cuerpo_territorio')}>Cuerpo Territorio</a>
 			</li>
 		</ul>
 	</section>

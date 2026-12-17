@@ -20,7 +20,7 @@
 	{#if data.flow}
 		<section>
 			<h2>Donación única online</h2>
-			<a href={data.flow} target="_blank"> Donar </a>
+			<a href={data.flow} target="_blank" rel="noopener external"> Donar </a>
 			<small>*Serás redirigido al portal de pagos</small>
 		</section>
 	{/if}

@@ -1,14 +1,8 @@
 <script lang="ts">
+	import type { Event } from '#types/Event.ts';
+
 	interface Props {
-		event: {
-		img: string;
-		imgAlt: string;
-		title: string;
-		description: string;
-		date: string;
-		time: string;
-		location: string;
-	};
+		event: Event;
 	}
 
 	let { event }: Props = $props();
@@ -20,6 +14,7 @@
 		<img src={event.img} alt={event.imgAlt} />
 		<div class="event-description">
 			<h3>{event.title}</h3>
+			<!-- eslint-disable-next-line svelte/no-at-html-tags -->
 			{@html event.description}
 			<div class="event-location">
 				<span>

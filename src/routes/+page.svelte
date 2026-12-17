@@ -1,10 +1,12 @@
 <script lang="ts">
+	import { resolve } from '$app/paths';
 	import type { Article as ArticleModel } from '#types/Article.ts';
+	import type { Event as EventModel } from '#types/Event.ts';
 	import Article from '#lib/Article.svelte';
 	import Event from '#lib/Event.svelte';
 
 	interface Props {
-		data: { articles: ArticleModel[]; events: any[] };
+		data: { articles: ArticleModel[]; events: EventModel[] };
 	}
 
 	let { data }: Props = $props();
@@ -46,7 +48,7 @@
 					<Article {article} />
 				{/each}
 				<div class="more-news">
-					<a href="/noticias">Ver todas las noticias</a>
+					<a href={resolve('/noticias')}>Ver todas las noticias</a>
 				</div>
 			</section>
 		{/if}

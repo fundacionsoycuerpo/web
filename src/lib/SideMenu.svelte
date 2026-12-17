@@ -1,4 +1,5 @@
 <script>
+	import { resolve } from '$app/paths';
 	import { menuIsOpen } from '../stores';
 
 	function toggle() {
@@ -9,43 +10,43 @@
 <nav class={$menuIsOpen ? 'open' : ''}>
 	<ul>
 		<li>
-			<a href="/" onclick={toggle}>Inicio</a>
+			<a href={resolve('/')} onclick={toggle}>Inicio</a>
 		</li>
 		<li>
-			<a href="/quienes_somos" onclick={toggle}>Quienes somos</a>
+			<a href={resolve('/quienes_somos')} onclick={toggle}>Quienes somos</a>
 		</li>
 		<li>
-			<a href="/equipo" onclick={toggle}>Equipo</a>
+			<a href={resolve('/equipo')} onclick={toggle}>Equipo</a>
 		</li>
 		<li>
-			<a href="/donaciones" onclick={toggle}>Donaciones</a>
+			<a href={resolve('/donaciones')} onclick={toggle}>Donaciones</a>
 		</li>
 		<li>
-			<a href="/proyectos" onclick={toggle}>Proyectos</a>
+			<a href={resolve('/proyectos')} onclick={toggle}>Proyectos</a>
 		</li>
 		<li id="deps">
 			<b>Departamentos</b>
 			<ul>
 				<li>
-					<a href="/departamentos/arte" onclick={toggle}>Arte</a>
+					<a href={resolve('/departamentos/[slug]', { slug: 'arte' })} onclick={toggle}>Arte</a>
 				</li>
 				<li>
-					<a href="/departamentos/plataformas" onclick={toggle}>Plataformas</a>
+					<a href={resolve('/departamentos/[slug]', { slug: 'plataformas' })} onclick={toggle}>Plataformas</a>
 				</li>
 				<li>
-					<a href="/departamentos/salud" onclick={toggle}>Salud</a>
+					<a href={resolve('/departamentos/[slug]', { slug: 'salud' })} onclick={toggle}>Salud</a>
 				</li>
 			</ul>
 		</li>
 		<li>
-			<a href="/galeria" onclick={toggle}>Galería</a>
+			<a href={resolve('/galeria')} onclick={toggle}>Galería</a>
 		</li>
 
 		<li>
-			<a href="/noticias" onclick={toggle}>Noticias</a>
+			<a href={resolve('/noticias')} onclick={toggle}>Noticias</a>
 		</li>
 		<li>
-			<a href="/documentos" onclick={toggle}>Documentos</a>
+			<a href={resolve('/documentos')} onclick={toggle}>Documentos</a>
 		</li>
 	</ul>
 </nav>

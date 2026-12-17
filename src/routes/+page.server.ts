@@ -33,7 +33,7 @@ export function load() {
 					.map((at) => tags.find((tag) => tag.id === at.tag_id));
 				return formatArticle({ ...article, media, tags: tags_ });
 			}),
-		events: events.slice(0, 3).map((e: any) => {
+		events: events.slice(0, 3).map((e) => {
 			return { ...e, description: marked.parse(e.description) };
 		})
 	};

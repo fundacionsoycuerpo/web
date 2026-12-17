@@ -1,3 +1,7 @@
+<script lang="ts">
+	import { resolve } from '$app/paths';
+</script>
+
 <div class="inner-content">
 	<section class="ct description">
 		<div class="container">
@@ -13,10 +17,10 @@
 		<h2>Otros proyectos</h2>
 		<ul>
 			<li>
-				<a href="/proyectos/el_cuerpo_de_la_memoria">El cuerpo de la memoria</a>
+				<a href={resolve('/proyectos/el_cuerpo_de_la_memoria')}>El cuerpo de la memoria</a>
 			</li>
 			<li>
-				<a href="/proyectos/somos_cerro">Somos Cerro</a>
+				<a href={resolve('/proyectos/somos_cerro')}>Somos Cerro</a>
 			</li>
 		</ul>
 	</section>

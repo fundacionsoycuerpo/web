@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { resolve } from '$app/paths';
 	import type { Article } from '#types/Article.ts';
 	interface Props {
 		article: Article;
@@ -20,16 +21,30 @@
 			decoding="async"
 		/>
 		<div>
+			<!-- eslint-disable-next-line svelte/no-at-html-tags -->
 			{@html article.content}
 			{#if article.tags && article.tags.length}
 				<div class="tags">
 					{#each article.tags as tag (tag.id)}
-						<a class="tag" href="/{tag.url}"> #{tag.name} </a>
+						<a
+							class="tag"
+							href={resolve('/departamentos/[slug]', {
+								slug: tag.url.replace('departamentos/', '')
+							})}
+						>
+							#{tag.name}
+						</a>
 					{/each}
 				</div>
 			{/if}
 			{#if article.gallery_url}
-				<a href={article.gallery_url}>Ir a la galería</a>
+				<a
+					href={resolve('/galeria/[slug]', {
+						slug: article.gallery_url.replace(/^\/?galeria\//, '')
+					})}
+				>
+					Ir a la galería
+				</a>
 			{/if}
 		</div>
 	</div>

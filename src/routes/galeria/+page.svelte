@@ -1,6 +1,9 @@
 <script lang="ts">
+	import { resolve } from '$app/paths';
+	import type { Gallery } from '#types/Gallery.ts';
+
 	interface Props {
-		data: {galleries:any[]};
+		data: { galleries: Gallery[] };
 	}
 
 	let { data }: Props = $props();
@@ -15,7 +18,7 @@
 	<ul class="galleries">
 		{#each data.galleries as event (event.slug)}
 			<li>
-				<a href={'galeria/' + event.slug}>{event.content_title}</a>
+				<a href={resolve('/galeria/[slug]', { slug: event.slug })}>{event.content_title}</a>
 			</li>
 		{/each}
 	</ul>

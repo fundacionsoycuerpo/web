@@ -1,3 +1,7 @@
+<script lang="ts">
+	import { resolve } from '$app/paths';
+</script>
+
 <footer>
 	<div class="registration-form">
 		<div id="mc_embed_signup">
@@ -45,7 +49,7 @@
 	<hr />
 	<nav>
 		<div>
-			<a href="/">
+			<a href={resolve('/')}>
 				<img
 					class="logo"
 					src="/img/2610_Fundacion_Soy_Cuerpo_D_01-120x120.png"
@@ -58,18 +62,18 @@
 			</a>
 		</div>
 		<div>
-			<a href="/quienes_somos">Quienes somos</a>
-			<a href="/equipo">Equipo</a>
-			<a href="/donaciones">Donaciones</a>
-			<a href="/noticias">Noticias</a>
-			<a href="/proyectos">Proyectos</a>
+			<a href={resolve('/quienes_somos')}>Quienes somos</a>
+			<a href={resolve('/equipo')}>Equipo</a>
+			<a href={resolve('/donaciones')}>Donaciones</a>
+			<a href={resolve('/noticias')}>Noticias</a>
+			<a href={resolve('/proyectos')}>Proyectos</a>
 		</div>
 		<div>
-			<a href="/departamentos/arte">Departamento de arte</a>
-			<a href="/departamentos/plataformas">Departamento de plataformas</a>
-			<a href="/departamentos/salud">Departamento de salud</a>
-			<a href="/galeria">Galería</a>
-			<a href="/documentos">Documentos</a>
+			<a href={resolve('/departamentos/[slug]', { slug: 'arte' })}>Departamento de arte</a>
+			<a href={resolve('/departamentos/[slug]', { slug: 'plataformas' })}>Departamento de plataformas</a>
+			<a href={resolve('/departamentos/[slug]', { slug: 'salud' })}>Departamento de salud</a>
+			<a href={resolve('/galeria')}>Galería</a>
+			<a href={resolve('/documentos')}>Documentos</a>
 		</div>
 		<div class="social">
 			<a href="https://www.facebook.com/fundacionsoycuerpo">

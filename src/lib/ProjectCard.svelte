@@ -1,6 +1,9 @@
 <script lang="ts">
+	import { resolve } from '$app/paths';
+	import type { Project } from '#types/Project.ts';
+
 	interface Props {
-		project: { color: string; link: string; title: string };
+		project: Project;
 	}
 
 	let { project }: Props = $props();
@@ -9,7 +12,7 @@
 <a
 	class="project"
 	style="background: {project.color}; border:2px solid {project.color}"
-	href={project.link}>{project.title}</a
+	href={resolve(project.link)}>{project.title}</a
 >
 
 <style lang="css">

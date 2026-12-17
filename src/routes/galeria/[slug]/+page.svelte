@@ -1,8 +1,14 @@
 <script lang="ts">
+	import { resolve } from '$app/paths';
 	import Gallery from '#lib/Gallery.svelte';
+	import type { Gallery as GalleryModel, GalleryImage } from '#types/Gallery.ts';
 
 	interface Props {
-		data: { gallery: any; images: any; cover?: { width: number; height: number } };
+		data: {
+			gallery: GalleryModel;
+			images: GalleryImage[];
+			cover?: { width?: number; height?: number };
+		};
 	}
 
 	let { data = $bindable() }: Props = $props();
@@ -42,7 +48,7 @@
 		<div class="gallery">
 			<Gallery images={data.images} alt={data.gallery.imgsAlt} source={data.gallery.slug} />
 		</div>
-		<a href="/galeria">Volver a Galería</a>
+		<a href={resolve('/galeria')}>Volver a Galería</a>
 	</div>
 </div>
 

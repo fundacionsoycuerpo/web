@@ -1,8 +1,12 @@
 <script lang="ts">
 	import Article from '#lib/Article.svelte';
+	import type { Article as ArticleModel } from '#types/Article.ts';
 
 	interface Props {
-		data: { department: any; articles: any[] };
+		data: {
+			department: { name: string; description: string; manifest: string };
+			articles: ArticleModel[];
+		};
 	}
 
 	let { data }: Props = $props();
