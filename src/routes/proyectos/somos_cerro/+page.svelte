@@ -108,8 +108,7 @@
 		width: 100%;
 		height: auto;
 	}
-	section.events .event a,
-	section.projects .project a {
+	section.events .event a {
 		margin-top: 20px;
 		color: black;
 	}

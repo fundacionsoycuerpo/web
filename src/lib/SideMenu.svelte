@@ -51,7 +51,7 @@
 </nav>
 
 {#if $menuIsOpen}
-	<div class="overlay" onclick={toggle}></div>
+	<button type="button" class="overlay" aria-label="Cerrar menú" onclick={toggle}></button>
 {/if}
 
 <style lang="css">
@@ -86,6 +86,8 @@
 		right: 0px;
 		bottom: 0px;
 		background-color: rgba(0, 0, 0, 50%);
+		border: 0;
+		padding: 0;
 		z-index: 1;
 	}
 

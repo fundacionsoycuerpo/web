@@ -53,7 +53,7 @@
 		flex-direction: column;
 		align-items: center;
 	}
-	.contentimg {
+	.content img {
 		object-fit: contain;
 		object-position: top;
 		width: 100%;

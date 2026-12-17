@@ -76,11 +76,6 @@
 		width: 100%;
 	}
 
-	section.projects .project a {
-		margin-top: 20px;
-		color: white;
-	}
-
 	section.projects {
 		background: white;
 		display: flex;

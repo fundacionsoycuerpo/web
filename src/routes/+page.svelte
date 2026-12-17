@@ -100,7 +100,7 @@
 		justify-content: center;
 	}
 
-	article h3 {
+	.news :global(article h3) {
 		word-break: break-all;
 	}
 
