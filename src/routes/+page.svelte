@@ -1,7 +1,7 @@
 <script lang="ts">
-	import type { Article as ArticleModel } from '$types/Article';
-	import Article from '$lib/Article.svelte';
-	import Event from '$lib/Event.svelte';
+	import type { Article as ArticleModel } from '#types/Article.ts';
+	import Article from '#lib/Article.svelte';
+	import Event from '#lib/Event.svelte';
 
 	interface Props {
 		data: { articles: ArticleModel[]; events: any[] };

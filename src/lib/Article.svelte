@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { Article } from '$types/Article';
+	import type { Article } from '#types/Article.ts';
 	interface Props {
 		article: Article;
 	}

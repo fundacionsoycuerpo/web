@@ -1,5 +1,5 @@
 <script lang="ts">
-	import Gallery from '$lib/Gallery.svelte';
+	import Gallery from '#lib/Gallery.svelte';
 
 	interface Props {
 		data: { gallery: any; images: any; cover?: { width: number; height: number } };

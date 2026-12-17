@@ -1,5 +1,5 @@
 <script lang="ts">
-	import Article from '$lib/Article.svelte';
+	import Article from '#lib/Article.svelte';
 
 	interface Props {
 		data: { department: any; articles: any[] };

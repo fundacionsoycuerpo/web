@@ -1,6 +1,6 @@
 <script lang="ts">
-	import Article from '$lib/Article.svelte';
-	import type { Article as ArticleModel } from '$types/Article';
+	import Article from '#lib/Article.svelte';
+	import type { Article as ArticleModel } from '#types/Article.ts';
 	interface Props {
 		data: { articles: ArticleModel[] };
 	}
