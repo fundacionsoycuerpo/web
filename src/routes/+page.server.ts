@@ -34,7 +34,7 @@ export function load() {
 				return formatArticle({ ...article, media, tags: tags_ });
 			}),
 		events: events.slice(0, 3).map((e) => {
-			return { ...e, description: marked.parse(e.description) };
+			return { ...e, description: marked.parse(e.description, { async: false }) };
 		})
 	};
 }

@@ -18,7 +18,7 @@ export async function load() {
 					(file) => file.id === ufm.find((u) => u.related_id === _avatar?.id)?.upload_file_id
 				)
 			};
-			return { ...member, bio: marked.parse(member.bio), avatar };
+			return { ...member, bio: marked.parse(member.bio, { async: false }), avatar };
 		})
 	};
 }

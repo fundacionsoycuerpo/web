@@ -1,10 +1,10 @@
 import { error } from '@sveltejs/kit';
 import fs from 'fs';
 import path from 'path';
-import imageSize from 'image-size';
+import { imageSizeFromFile } from 'image-size/fromFile';
 import { galleries } from '#lib/_data/_galerias.ts';
 
-function getImages(slug: string) {
+async function getImages(slug: string) {
 	const dir = path.join('static', slug, 'gallery');
 
 	// El load ya validó que el slug exista en _galerias, pero eso no garantiza
@@ -18,16 +18,18 @@ function getImages(slug: string) {
 		);
 	}
 
-	return fs
-		.readdirSync(dir)
-		.filter((i) => /\.jpe?g$/i.test(i))
-		.map((i) => {
-			const { width, height } = imageSize(path.join(dir, i));
-			return { src: i, height, width };
-		});
+	return Promise.all(
+		fs
+			.readdirSync(dir)
+			.filter((i) => /\.jpe?g$/i.test(i))
+			.map(async (i) => {
+				const { width, height } = await imageSizeFromFile(path.join(dir, i));
+				return { src: i, height, width };
+			})
+	);
 }
 
-export function load({ params }: { params: { slug: string } }) {
+export async function load({ params }: { params: { slug: string } }) {
 	const gallery = galleries.find((g) => g.slug === params.slug);
 	if (!gallery) {
 		error(404, 'Page Not found');
@@ -37,7 +39,7 @@ export function load({ params }: { params: { slug: string } }) {
 	// de la galería. Sin width/height el navegador no reserva la altura y todo
 	// el contenido de abajo salta cuando la imagen termina de cargar.
 	const coverPath = path.join('static', params.slug, 'portada.jpg');
-	const cover = fs.existsSync(coverPath) ? imageSize(coverPath) : undefined;
+	const cover = fs.existsSync(coverPath) ? await imageSizeFromFile(coverPath) : undefined;
 
-	return { gallery, images: getImages(params.slug), cover };
+	return { gallery, images: await getImages(params.slug), cover };
 }
