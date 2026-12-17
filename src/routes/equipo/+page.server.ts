@@ -1,8 +1,8 @@
-import { captionedImages } from '$lib/_data/_captioned_images';
-import { members } from '$lib/_data/_members';
-import { membersComponents } from '$lib/_data/_members_components';
-import { uploadFile } from '$lib/_data/_upload_file';
-import { ufm } from '$lib/_data/_upload_file_morph';
+import { captionedImages } from '#lib/_data/_captioned_images.ts';
+import { members } from '#lib/_data/_members.ts';
+import { membersComponents } from '#lib/_data/_members_components.ts';
+import { uploadFile } from '#lib/_data/_upload_file.ts';
+import { ufm } from '#lib/_data/_upload_file_morph.ts';
 import { marked } from 'marked';
 
 export async function load() {

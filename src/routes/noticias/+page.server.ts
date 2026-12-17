@@ -1,11 +1,11 @@
-import { articles } from '$lib/_data/_articles';
-import { articlesComponents } from '$lib/_data/_articles_components';
-import { articlesTags } from '$lib/_data/_articles_tags';
-import { captionedImages } from '$lib/_data/_captioned_images';
-import { formatArticle } from '$lib/_data/_helpers';
-import { tags } from '$lib/_data/_tags';
-import { uploadFile } from '$lib/_data/_upload_file';
-import { ufm } from '$lib/_data/_upload_file_morph';
+import { articles } from '#lib/_data/_articles.ts';
+import { articlesComponents } from '#lib/_data/_articles_components.ts';
+import { articlesTags } from '#lib/_data/_articles_tags.ts';
+import { captionedImages } from '#lib/_data/_captioned_images.ts';
+import { formatArticle } from '#lib/_data/_helpers.ts';
+import { tags } from '#lib/_data/_tags.ts';
+import { uploadFile } from '#lib/_data/_upload_file.ts';
+import { ufm } from '#lib/_data/_upload_file_morph.ts';
 
 export function load() {
 	return {

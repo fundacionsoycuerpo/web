@@ -1,5 +1,5 @@
 <script lang="ts">
-	import ProjectCard from '$lib/ProjectCard.svelte';
+	import ProjectCard from '#lib/ProjectCard.svelte';
 
 	let projects = [
 		{

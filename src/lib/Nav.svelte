@@ -1,7 +1,7 @@
 <script>
 	import { menuIsOpen } from '../stores';
 
-	import Hamburguer from '$lib/Hamburguer.svelte';
+	import Hamburguer from '#lib/Hamburguer.svelte';
 
 	function close() {
 		menuIsOpen.update(() => false);

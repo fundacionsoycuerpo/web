@@ -1,5 +1,5 @@
 <script lang="ts">
-	import Member from '$lib/Member.svelte';
+	import Member from '#lib/Member.svelte';
 	interface Props {
 		data: { members: any[] };
 	}

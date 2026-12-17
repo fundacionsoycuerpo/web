@@ -2,7 +2,7 @@ import { error } from '@sveltejs/kit';
 import fs from 'fs';
 import path from 'path';
 import imageSize from 'image-size';
-import { galleries } from '$lib/_data/_galerias';
+import { galleries } from '#lib/_data/_galerias.ts';
 
 function getImages(slug: string) {
 	const dir = path.join('static', slug, 'gallery');

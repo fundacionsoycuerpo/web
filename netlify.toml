@@ -16,5 +16,5 @@
   NODE_VERSION = "24"
   FLOW_URL = "https://www.flow.cl/btn.php?token=xx2flzy"
 
-# Ojo: NO agregar [[redirects]] acá. adapter-netlify@4 lanza error si encuentra
-# redirects en netlify.toml; van en static/_redirects.
+# Ojo: NO agregar [[redirects]] acá. adapter-netlify lanza error si encuentra
+# redirects en netlify.toml; van en _redirects en la raíz del proyecto.
