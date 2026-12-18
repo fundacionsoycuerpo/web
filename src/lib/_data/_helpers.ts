@@ -1,6 +1,6 @@
 import { marked } from 'marked';
 import * as dateFns from 'date-fns';
-import es from 'date-fns/locale/es/index.js';
+import { es } from 'date-fns/locale';
 
 interface FormattableArticle {
 	content?: string;
@@ -9,7 +9,7 @@ interface FormattableArticle {
 
 export const formatArticle = <T extends FormattableArticle>(article: T): T => {
 	if (article.content) {
-		article.content = marked.parse(article.content);
+		article.content = marked.parse(article.content, { async: false });
 	}
 	if (article.published_at) {
 		article.published_at = dateFns.format(
