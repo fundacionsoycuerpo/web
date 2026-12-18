@@ -1,6 +1,8 @@
 <script lang="ts">
+	import type { Member } from '#types/Member.ts';
+
 	interface Props {
-		member: { avatar: any; name: string; role: string; email: string; bio: string };
+		member: Member;
 	}
 
 	let { member }: Props = $props();
@@ -26,6 +28,7 @@
 	</div>
 
 	<div class="expanded-info">
+		<!-- eslint-disable-next-line svelte/no-at-html-tags -->
 		{@html member.bio}
 	</div>
 </div>

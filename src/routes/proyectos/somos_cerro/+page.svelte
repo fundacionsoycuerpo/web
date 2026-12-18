@@ -1,3 +1,7 @@
+<script lang="ts">
+	import { resolve } from '$app/paths';
+</script>
+
 <div class="inner-content">
 	<section class="sc description">
 		<div class="container">
@@ -13,7 +17,7 @@
 		<div class="container">
 			<div class="event">
 				<h2>Somos Cerro 2019</h2>
-				<a href="/galeria/2019_12_21_somos_cerro">Ir a la galería</a>
+				<a href={resolve('/galeria/[slug]', { slug: '2019_12_21_somos_cerro' })}>Ir a la galería</a>
 				<img src="/img/afiche_somos_cerro.jpg" alt="" width="940" height="788" />
 			</div>
 		</div>
@@ -22,10 +26,10 @@
 		<h2>Otros proyectos</h2>
 		<ul>
 			<li>
-				<a href="/proyectos/el_cuerpo_de_la_memoria">El cuerpo de la memoria</a>
+				<a href={resolve('/proyectos/el_cuerpo_de_la_memoria')}>El cuerpo de la memoria</a>
 			</li>
 			<li>
-				<a href="/proyectos/cuerpo_territorio">Cuerpo Territorio</a>
+				<a href={resolve('/proyectos/cuerpo_territorio')}>Cuerpo Territorio</a>
 			</li>
 		</ul>
 	</section>
@@ -108,8 +112,7 @@
 		width: 100%;
 		height: auto;
 	}
-	section.events .event a,
-	section.projects .project a {
+	section.events .event a {
 		margin-top: 20px;
 		color: black;
 	}

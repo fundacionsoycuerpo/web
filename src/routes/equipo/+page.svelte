@@ -1,7 +1,9 @@
 <script lang="ts">
 	import Member from '#lib/Member.svelte';
+	import type { Member as MemberModel } from '#types/Member.ts';
+
 	interface Props {
-		data: { members: any[] };
+		data: { members: MemberModel[] };
 	}
 
 	let { data }: Props = $props();

@@ -1,7 +1,8 @@
 <script lang="ts">
 	import ProjectCard from '#lib/ProjectCard.svelte';
+	import type { Project } from '#types/Project.ts';
 
-	let projects = [
+	let projects: Project[] = [
 		{
 			title: 'El Cuerpo de la Memoria',
 			description:

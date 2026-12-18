@@ -8,7 +8,7 @@ import { tags } from '#lib/_data/_tags.ts';
 import { uploadFile } from '#lib/_data/_upload_file.ts';
 import { ufm } from '#lib/_data/_upload_file_morph.ts';
 
-export async function load({ params }: { params: any }) {
+export async function load({ params }: { params: { slug: string } }) {
 	const department = departments.find((department) => department.slug === params.slug);
 	if (!department) {
 		return;
